@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "framecheck"
+version = "1.0.0"
+description = "Verify rendered videos and images: pixel statistics, template-signature detection, and motion measurement."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["numpy", "Pillow"]
+authors = [{ name = "DreamNet Code Studio" }]
+keywords = ["computer-vision", "video", "verification", "image-analysis", "qa"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Multimedia :: Video",
+    "Topic :: Scientific/Engineering :: Image Processing",
+]
+
+[project.scripts]
+framecheck = "framecheck.cli:main"
+
+[project.urls]
+Homepage = "https://dreamnet.ink"
+
+[tool.setuptools.packages.find]
+where = ["src"]

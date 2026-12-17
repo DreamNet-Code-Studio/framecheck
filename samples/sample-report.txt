@@ -1,0 +1,21 @@
+samples/text-card.mp4
+  verdict: suspect-flat-template
+  duration: 15.0s
+  frame t=7s: distinct=349 dominant=0.4579 edge=0.0074 flat=0.905
+    signature MATCH: figure-icon-light-palette observed={'teal': 4730, 'orange': 925} expected~{'teal': 4891.0, 'orange': 919.0}
+  frame t=13s: distinct=374 dominant=0.4549 edge=0.0077 flat=0.894
+    signature MATCH: figure-icon-light-palette observed={'teal': 5149, 'orange': 921} expected~{'teal': 4891.0, 'orange': 919.0}
+  motion: 0.22% of pixels changed (mean |change| 0.29) — STATIC
+samples/scene.mp4
+  verdict: no-automated-flags
+  duration: 15.0s
+  frame t=7s: distinct=390 dominant=0.5406 edge=0.0066 flat=0.915
+  frame t=13s: distinct=463 dominant=0.5352 edge=0.007 flat=0.9058
+  motion: 1.37% of pixels changed (mean |change| 0.75)
+samples/text-card-t7.jpg
+  verdict: suspect-flat-template
+  stats: distinct=349 dominant=0.4579 edge=0.0074 flat=0.905
+  signature MATCH: figure-icon-light-palette observed={'teal': 4730, 'orange': 925} expected~{'teal': 4891.0, 'orange': 919.0}
+samples/scene-t7.jpg
+  verdict: no-automated-flags
+  stats: distinct=390 dominant=0.5406 edge=0.0066 flat=0.915

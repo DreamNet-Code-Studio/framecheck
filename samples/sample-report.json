@@ -1,0 +1,180 @@
+[
+  {
+    "path": "samples/text-card.mp4",
+    "kind": "video",
+    "frames": {
+      "7": {
+        "stats": {
+          "width": 1080,
+          "height": 1920,
+          "distinct_colors": 349,
+          "dominant_color_share": 0.4579,
+          "dominant_color_rgb": [
+            192,
+            144,
+            96
+          ],
+          "edge_density": 0.0074,
+          "flat_fraction": 0.905
+        },
+        "signature_matches": [
+          {
+            "signature": "figure-icon-light-palette",
+            "matched": true,
+            "observed_counts": {
+              "teal": 4730,
+              "orange": 925
+            },
+            "expected_counts": {
+              "teal": 4891.0,
+              "orange": 919.0
+            }
+          }
+        ]
+      },
+      "13": {
+        "stats": {
+          "width": 1080,
+          "height": 1920,
+          "distinct_colors": 374,
+          "dominant_color_share": 0.4549,
+          "dominant_color_rgb": [
+            192,
+            144,
+            96
+          ],
+          "edge_density": 0.0077,
+          "flat_fraction": 0.894
+        },
+        "signature_matches": [
+          {
+            "signature": "figure-icon-light-palette",
+            "matched": true,
+            "observed_counts": {
+              "teal": 5149,
+              "orange": 921
+            },
+            "expected_counts": {
+              "teal": 4891.0,
+              "orange": 919.0
+            }
+          }
+        ]
+      }
+    },
+    "flags": [
+      "suspect-flat-template",
+      "suspect-static"
+    ],
+    "duration_s": 15.0,
+    "motion": {
+      "changed_fraction": 0.0022,
+      "mean_abs_change": 0.29,
+      "static": true,
+      "static_threshold": 0.01
+    },
+    "verdict": "suspect-flat-template"
+  },
+  {
+    "path": "samples/scene.mp4",
+    "kind": "video",
+    "frames": {
+      "7": {
+        "stats": {
+          "width": 1080,
+          "height": 1920,
+          "distinct_colors": 390,
+          "dominant_color_share": 0.5406,
+          "dominant_color_rgb": [
+            192,
+            144,
+            96
+          ],
+          "edge_density": 0.0066,
+          "flat_fraction": 0.915
+        },
+        "signature_matches": []
+      },
+      "13": {
+        "stats": {
+          "width": 1080,
+          "height": 1920,
+          "distinct_colors": 463,
+          "dominant_color_share": 0.5352,
+          "dominant_color_rgb": [
+            192,
+            144,
+            96
+          ],
+          "edge_density": 0.007,
+          "flat_fraction": 0.9058
+        },
+        "signature_matches": []
+      }
+    },
+    "flags": [],
+    "duration_s": 15.0,
+    "motion": {
+      "changed_fraction": 0.0137,
+      "mean_abs_change": 0.75,
+      "static": false,
+      "static_threshold": 0.01
+    },
+    "verdict": "no-automated-flags"
+  },
+  {
+    "path": "samples/text-card-t7.jpg",
+    "kind": "image",
+    "stats": {
+      "width": 1080,
+      "height": 1920,
+      "distinct_colors": 349,
+      "dominant_color_share": 0.4579,
+      "dominant_color_rgb": [
+        192,
+        144,
+        96
+      ],
+      "edge_density": 0.0074,
+      "flat_fraction": 0.905
+    },
+    "signature_matches": [
+      {
+        "signature": "figure-icon-light-palette",
+        "matched": true,
+        "observed_counts": {
+          "teal": 4730,
+          "orange": 925
+        },
+        "expected_counts": {
+          "teal": 4891.0,
+          "orange": 919.0
+        }
+      }
+    ],
+    "flags": [
+      "suspect-flat-template"
+    ],
+    "verdict": "suspect-flat-template"
+  },
+  {
+    "path": "samples/scene-t7.jpg",
+    "kind": "image",
+    "stats": {
+      "width": 1080,
+      "height": 1920,
+      "distinct_colors": 390,
+      "dominant_color_share": 0.5406,
+      "dominant_color_rgb": [
+        192,
+        144,
+        96
+      ],
+      "edge_density": 0.0066,
+      "flat_fraction": 0.915
+    },
+    "signature_matches": [],
+    "flags": [],
+    "verdict": "no-automated-flags"
+  }
+]
